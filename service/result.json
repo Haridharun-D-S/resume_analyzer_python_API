@@ -1,0 +1,25 @@
+{
+    "total_word_count": 34,
+    "key_word_count": 18,
+    "skill_remarks": "",
+    "skill_set_found": [
+        "sql",
+        "flask",
+        "pandas",
+        "python"
+    ],
+    "score": 80.0,
+    "location": "chennai",
+    "hobby_set": [
+        "play",
+        "workout",
+        "sleep",
+        "eat",
+        "sing"
+    ],
+    "warning": [
+        "",
+        "",
+        ""
+    ]
+}
